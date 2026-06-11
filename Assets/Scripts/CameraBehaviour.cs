@@ -1,0 +1,35 @@
+using UnityEngine;
+
+public class CameraBehaviour : MonoBehaviour{
+    public float offset;
+    public GameObject spawner;
+    public GameObject despawner;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start() {
+        
+    }
+
+    // Update is called once per frame
+    void Update() {
+        
+    }
+
+public void OnTriggerEnter2D(Collider2D other) {
+    //something touches the trigger collider
+    if(other.gameObject.CompareTag("Player")){
+        moveUp(gameObject);
+        moveUp(spawner);
+        moveUp(despawner);
+
+
+    }
+}
+public void moveUp(GameObject objectToMove) {
+        Vector3 currentPos = objectToMove.transform.position;
+        currentPos.y = currentPos.y + offset;
+        objectToMove.transform.position = currentPos;
+    }
+
+
+}

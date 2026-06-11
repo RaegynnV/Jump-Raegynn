@@ -10,11 +10,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 2.58
       objectReference: {fileID: 0}
     - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -3.3
       objectReference: {fileID: 0}
     - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_LocalPosition.z
@@ -52,6 +52,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: WarriorPurple
       objectReference: {fileID: 0}
+    - target: {fileID: 3554804915806851349, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_Constraints
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 6989499056705019012, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.81
+      objectReference: {fileID: 0}
+    - target: {fileID: 6989499056705019012, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 0.91
+      objectReference: {fileID: 0}
     - target: {fileID: 8258649627876859160, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -59,5 +71,29 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3432461812324272701, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3717754157598928537}
   m_SourcePrefab: {fileID: 100100000, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+--- !u!1 &8621363298849607976 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3432461812324272701, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+  m_PrefabInstance: {fileID: 6343234223573031701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3717754157598928537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8621363298849607976}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 122d103e41cdb45c8bb6503726bf6fda, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBehavior
+  moveSpeed: 0.01
+  jumpForce: 9.8
+  moving: 0
+  jumping: 0
