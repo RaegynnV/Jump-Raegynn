@@ -24,6 +24,7 @@ public void OnTriggerEnter2D(Collider2D other) {
         moveUp(despawner);
         moveUp(LeftWall);
         moveUp(RightWall);
+        spawner.GetComponent<SpawnerBehaviour>().createPlatform();
 
     }
 }

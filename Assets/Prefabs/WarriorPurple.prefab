@@ -10,11 +10,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.58
+      value: 2.51
       objectReference: {fileID: 0}
     - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.3
+      value: -2.32
       objectReference: {fileID: 0}
     - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_LocalPosition.z
@@ -51,6 +51,10 @@ PrefabInstance:
     - target: {fileID: 3432461812324272701, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_Name
       value: WarriorPurple
+      objectReference: {fileID: 0}
+    - target: {fileID: 3432461812324272701, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_TagString
+      value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 3554804915806851349, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_Constraints
@@ -94,6 +98,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerBehavior
   moveSpeed: 0.01
-  jumpForce: 9.8
+  jumpForce: 7.5
   moving: 0
   jumping: 0
