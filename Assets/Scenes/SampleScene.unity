@@ -826,11 +826,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6363329517490054604, guid: 614cc869815864f1988aa655ae052bd0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.62
+      value: 2.51
       objectReference: {fileID: 0}
     - target: {fileID: 6363329517490054604, guid: 614cc869815864f1988aa655ae052bd0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.54
+      value: -2.32
       objectReference: {fileID: 0}
     - target: {fileID: 6363329517490054604, guid: 614cc869815864f1988aa655ae052bd0, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1216,7 +1216,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.05252552, y: 2.324218}
+  m_Offset: {x: 0.05252552, y: 3.0363557}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1226,7 +1226,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 23.217947, y: 5.648436}
+  m_Size: {x: 23.217947, y: 4.2241607}
   m_EdgeRadius: 0
 --- !u!114 &519420035
 MonoBehaviour:
@@ -1240,6 +1240,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4fb2e5a3444844b3a45e912fa059858, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraBehaviourScript
+  offset: 2.93
+  spawner: {fileID: 1059628705}
+  despawner: {fileID: 1312401856}
+  LeftWall: {fileID: 750078835}
+  RightWall: {fileID: 474779626}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -1810,6 +1815,8 @@ MonoBehaviour:
   platformPrefab: {fileID: 1138787924185694219, guid: 1c5402308f1d54394a2cf23d56d4d318, type: 3}
   min: 0.88
   max: 6
+  minPos: -8.61
+  maxPos: 8.61
 --- !u!1 &1096653107 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1138787924185694219, guid: 1c5402308f1d54394a2cf23d56d4d318, type: 3}
@@ -2187,6 +2194,8 @@ MonoBehaviour:
   platformPrefab: {fileID: 1138787924185694219, guid: 1c5402308f1d54394a2cf23d56d4d318, type: 3}
   min: 0.88
   max: 6
+  minPos: -8.61
+  maxPos: 8.61
 --- !u!212 &1312401858
 SpriteRenderer:
   serializedVersion: 2
@@ -2582,7 +2591,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9104109432341501920, guid: 1c5402308f1d54394a2cf23d56d4d318, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.3
+      value: 1.47
       objectReference: {fileID: 0}
     - target: {fileID: 9104109432341501920, guid: 1c5402308f1d54394a2cf23d56d4d318, type: 3}
       propertyPath: m_LocalPosition.z

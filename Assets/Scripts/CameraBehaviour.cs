@@ -4,7 +4,8 @@ public class CameraBehaviour : MonoBehaviour{
     public float offset;
     public GameObject spawner;
     public GameObject despawner;
-
+    public GameObject LeftWall;
+    public GameObject RightWall;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() {
         
@@ -21,7 +22,8 @@ public void OnTriggerEnter2D(Collider2D other) {
         moveUp(gameObject);
         moveUp(spawner);
         moveUp(despawner);
-
+        moveUp(LeftWall);
+        moveUp(RightWall);
 
     }
 }
