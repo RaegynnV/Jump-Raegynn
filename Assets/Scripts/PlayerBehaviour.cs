@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using TMPro;
 public class PlayerBehavior : MonoBehaviour {
    
     public float moveSpeed = .1f;
@@ -7,13 +8,17 @@ public class PlayerBehavior : MonoBehaviour {
     public bool moving;
     public bool jumping;
      private Rigidbody2D body;
+     private AudioSource jumpsound;
      Animator anim ;
+     private int altitude;
+     public TMP_Text altitudeText;
     void Start() {
         moving =false;
         jumping = false;
         body = GetComponent <Rigidbody2D>();
-
         anim = GetComponent<Animator>();
+        jumpsound = GetComponent<AudioSource>();
+        altitude = 0;
     }
 
     // Update is called once per frame
@@ -54,17 +59,12 @@ public class PlayerBehavior : MonoBehaviour {
         float number = Random.Range(0.1f, 2.0f);
         print(number);
         body.AddForceY(jumpForce+number, ForceMode2D.Impulse);
-        
-        //int RandomIndex = Random.Range(0, enemies.Length);
-
-        //GameObject current = enemies [RandomIndex];
-
-        //print(RandomIndex + ": " + currentObject.name);
-        // Vector2 currentpos = currentObject.transform.position;
-        // currentpos.x = currentpos.x + 1;
-       // currentObject.transform.position = current;
-    }
-
+        jumpsound.Stop();
+        jumpsound.Play();
+        altitude = (int) transform.position.y * 10;
+        altitudeText.text = "Altitude: " + altitude.ToString();
+     }
+    
     if(Keyboard.current.leftArrowKey.isPressed || 
        Keyboard.current.aKey.isPressed){
         Vector2 current = transform.position;
