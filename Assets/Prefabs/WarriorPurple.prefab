@@ -9,12 +9,24 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.3434987
+      objectReference: {fileID: 0}
+    - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2.1053839
+      objectReference: {fileID: 0}
+    - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.51
+      value: 2.6599998
       objectReference: {fileID: 0}
     - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.32
+      value: -1.3599999
       objectReference: {fileID: 0}
     - target: {fileID: 20450436480466649, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_LocalPosition.z
@@ -68,10 +80,34 @@ PrefabInstance:
       propertyPath: m_SpriteTilingProperty.oldSize.y
       value: 0.91
       objectReference: {fileID: 0}
+    - target: {fileID: 6989499056705019012, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[11].x
+      value: -0.3472422
+      objectReference: {fileID: 0}
+    - target: {fileID: 6989499056705019012, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[11].y
+      value: 0.3481872
+      objectReference: {fileID: 0}
+    - target: {fileID: 6989499056705019012, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[12].x
+      value: -0.36056805
+      objectReference: {fileID: 0}
+    - target: {fileID: 6989499056705019012, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[12].y
+      value: 0.34217206
+      objectReference: {fileID: 0}
+    - target: {fileID: 6989499056705019012, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[15].x
+      value: -0.42145315
+      objectReference: {fileID: 0}
+    - target: {fileID: 6989499056705019012, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      propertyPath: m_Points.m_Paths.Array.data[0].Array.data[15].y
+      value: 0.16092835
+      objectReference: {fileID: 0}
     - target: {fileID: 8258649627876859160, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 7384290322352760091, guid: 92132b5c08c0d448cb0b0c562ff7a8c3, type: 3}
+      objectReference: {fileID: -152444847961404758, guid: d8c2423b46def4bf4923a81b390bd61a, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -79,6 +115,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3432461812324272701, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3717754157598928537}
+    - targetCorrespondingSourceObject: {fileID: 3432461812324272701, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1653454493795321093}
   m_SourcePrefab: {fileID: 100100000, guid: 700d1a23ac1d04f92a5f06c96e705703, type: 3}
 --- !u!1 &8621363298849607976 stripped
 GameObject:
@@ -98,6 +137,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerBehavior
   moveSpeed: 0.01
-  jumpForce: 7.5
-  moving: 0
+  jumpForce: 7
+  moving: 1
   jumping: 0
+--- !u!95 &1653454493795321093
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8621363298849607976}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 512c0cfaa02de4a49ab407e277c0c52f, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
